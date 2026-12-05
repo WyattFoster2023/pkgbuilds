@@ -28,6 +28,7 @@ depends=(
   libcanberra
   mpv
   cliphist
+  clipspeak
   wl-clipboard
   grim
   slurp

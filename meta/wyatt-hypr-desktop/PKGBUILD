@@ -56,6 +56,8 @@ depends=(
   wayle-fork
   skwd-daemon-bin
   skwd-wall
+  cups
+  epson-inkjet-printer-escpr2
 )
 
 package() {

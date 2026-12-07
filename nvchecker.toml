@@ -30,3 +30,5 @@ source = "aur"
 source = "aur"
 [hyprdynamicmonitors-bin]
 source = "aur"
+[epson-inkjet-printer-escpr2]
+source = "aur"

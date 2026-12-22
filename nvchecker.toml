@@ -11,6 +11,12 @@ github = "WyattFoster2023/wayle"
 use_max_tag = true
 prefix = "v"
 
+[clipspeak]
+source = "github"
+github = "WyattFoster2023/clipspeak"
+use_max_tag = true
+prefix = "v"
+
 # AUR packages (seed aur/<name>/ with the AUR recipe before the first build):
 [paru-bin]
 source = "aur"

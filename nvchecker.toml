@@ -37,3 +37,5 @@ source = "aur"
 source = "aur"
 [epson-inkjet-printer-escpr2]
 source = "aur"
+[todoist-appimage]
+source = "aur"

@@ -21,6 +21,7 @@ depends=(
   steam  # official [multilib]; needs multilib enabled in /etc/pacman.conf
   gamescope  # official; game-scoped resolution/upscaling compositor (Steam launch options)
   syncthing
+  todoist-appimage  # AUR (seeded by update-check); official Todoist AppImage
 )
 optdepends=(
   'blender: 3D modelling'

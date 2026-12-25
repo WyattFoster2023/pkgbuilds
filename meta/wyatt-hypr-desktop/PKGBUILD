@@ -35,7 +35,7 @@ depends=(
   swappy
   kitty
   rofi
-  hyprdynamicmonitors-bin
+  hyprdynamicmonitors-lua
   dolphin
   gnome-characters
   cava

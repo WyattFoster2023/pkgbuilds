@@ -1,4 +1,5 @@
 # One entry per package in aur/ and own/. `wayle-fork` follows Wyatt's fork.
+# Deliberately NOT listed: hyprdynamicmonitors-lua (own/, pinned to a commit; bump by hand).
 # Enumeration is THIS file, not the aur/ folder: a package listed here without an
 # aur/<name>/ folder is treated as new and seeded by the next update-check PR.
 [__config__]
@@ -33,8 +34,6 @@ source = "aur"
 [acer-wmi-battery-dkms]
 source = "aur"
 [awcc-bin]
-source = "aur"
-[hyprdynamicmonitors-bin]
 source = "aur"
 [epson-inkjet-printer-escpr2]
 source = "aur"

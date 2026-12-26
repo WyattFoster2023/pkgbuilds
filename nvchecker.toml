@@ -39,3 +39,5 @@ source = "aur"
 source = "aur"
 [todoist-appimage]
 source = "aur"
+[bambustudio-bin]
+source = "aur"

@@ -2,7 +2,7 @@
 # Contributor: George Woodall <georgewoodall82@gmail.com>
 pkgname=bambustudio-bin
 pkgver=02.09.01.70
-pkgrel=1
+pkgrel=2
 pkgdesc="PC Software for BambuLab's 3D printers"
 arch=("x86_64")
 url="https://github.com/bambulab/BambuStudio"
@@ -31,6 +31,9 @@ package() {
     patchelf --replace-needed libwebkit2gtk-4.0.so.37 libwebkit2gtk-4.1.so.0 "$pkgdir/opt/bambustudio-bin/bin/bambu-studio"
     patchelf --replace-needed libjavascriptcoregtk-4.0.so.18 libjavascriptcoregtk-4.1.so.0 "$pkgdir/opt/bambustudio-bin/bin/bambu-studio"
     patchelf --replace-needed libsoup-2.4.so.1 libsoup-3.0.so.0 "$pkgdir/opt/bambustudio-bin/bin/bambu-studio"
+
+    # AppImage extraction yields root-only dirs (0700); make them world-readable
+    chmod -R u=rwX,go=rX "$pkgdir/opt/bambustudio-bin" "$pkgdir/usr"
 
     cd "$srcdir"
     mkdir "$pkgdir/usr/bin/"

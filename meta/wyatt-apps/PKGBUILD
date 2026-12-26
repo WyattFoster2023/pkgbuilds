@@ -23,9 +23,9 @@ depends=(
   syncthing
   todoist-appimage  # AUR (seeded by update-check); official Todoist AppImage
   bambustudio-bin  # AUR (seeded by update-check); Bambu Lab slicer
+  blender  # official; 3D modelling
 )
 optdepends=(
-  'blender: 3D modelling'
   'freecad: CAD'
   'kicad: PCB design'
   'inkscape: vector graphics'

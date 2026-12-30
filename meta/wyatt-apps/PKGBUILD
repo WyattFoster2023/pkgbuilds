@@ -24,6 +24,7 @@ depends=(
   todoist-appimage  # AUR (seeded by update-check); official Todoist AppImage
   bambustudio-bin  # AUR (seeded by update-check); Bambu Lab slicer
   blender  # official; 3D modelling
+  krita  # official; digital painting
 )
 optdepends=(
   'freecad: CAD'

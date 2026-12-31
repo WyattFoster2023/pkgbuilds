@@ -1,6 +1,6 @@
 # Maintainer: Wyatt Foster <wyattfosteredu@gmail.com>
 pkgname=clipspeak
-pkgver=0.1.0
+pkgver=0.1.2
 pkgrel=1
 pkgdesc='Clean clipboard text and read it aloud through an OpenAI-compatible TTS server (Kokoro-FastAPI)'
 arch=('any')
@@ -13,8 +13,20 @@ optdepends=('pipewire-audio: lowest-latency playback through pw-cat (default pla
             'libpulse: pacat player'
             'libnotify: desktop notifications'
             'python-ftfy: more thorough repair of broken Unicode')
-source=("$pkgname::git+$url.git#tag=v$pkgver")
+source=("$pkgname::git+$url.git")
 sha256sums=('SKIP')
+
+# Follow the newest v* tag so the nightly nvchecker bump (rebuild via workflow_dispatch) picks up
+# new releases; a hardcoded pkgver here kept rebuilding the old tag.
+pkgver() {
+  cd "$pkgname"
+  git tag --list 'v*' --sort=-v:refname | head -n1 | sed 's/^v//'
+}
+
+prepare() {
+  cd "$pkgname"
+  git checkout -q "v$pkgver"
+}
 
 check() {
   cd "$pkgname"

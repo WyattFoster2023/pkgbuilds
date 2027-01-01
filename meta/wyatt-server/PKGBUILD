@@ -1,0 +1,30 @@
+# Maintainer: Wyatt Foster <wyattfosteredu@gmail.com>
+pkgname=wyatt-server
+pkgver=1
+pkgrel=1
+pkgdesc='Wyatt: headless k3s node (storage, backups, secrets tooling)'
+arch=('any')
+url='https://github.com/WyattFoster2023/pkgbuilds'
+license=('MIT')
+# k3s itself is installed from the upstream script into /usr/local/bin (not packaged here);
+# it brings its own containerd, so no docker/podman is needed. tailscale and openssh come from wyatt-base.
+depends=(
+  wyatt-base
+  # Longhorn: iscsiadm on the node, NFS server for the backup target at /srv/nfs/longhorn
+  open-iscsi
+  nfs-utils
+  # LAN file shares (filestore, media, downloads)
+  samba
+  # memory: compressed swap, see /etc/systemd/zram-generator.conf
+  zram-generator
+  # ops
+  rsync
+  tcpdump
+  sops
+  age
+  cmctl
+)
+optdepends=(
+  'sunshine: game streaming'
+  'syncthing: file sync'
+)

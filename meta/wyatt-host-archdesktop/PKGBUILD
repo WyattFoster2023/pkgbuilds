@@ -1,0 +1,18 @@
+# Maintainer: Wyatt Foster <wyattfosteredu@gmail.com>
+pkgname=wyatt-host-archdesktop
+pkgver=1
+pkgrel=1
+pkgdesc='Wyatt: archdesktop (AMD CPU, NVIDIA GPU) k3s server hardware'
+arch=('any')
+url='https://github.com/WyattFoster2023/pkgbuilds'
+license=('MIT')
+depends=(
+  wyatt-server
+  linux-firmware
+  linux-headers
+  amd-ucode
+  nvidia-open
+  nvidia-utils
+  nvidia-container-toolkit
+  coolercontrol
+)

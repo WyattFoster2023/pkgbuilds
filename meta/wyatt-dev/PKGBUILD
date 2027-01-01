@@ -1,0 +1,17 @@
+# Maintainer: Wyatt Foster <wyattfosteredu@gmail.com>
+pkgname=wyatt-dev
+pkgver=1
+pkgrel=1
+pkgdesc='Wyatt: container and JS/Python dev tooling (workstations, not servers)'
+arch=('any')
+url='https://github.com/WyattFoster2023/pkgbuilds'
+license=('MIT')
+depends=(
+  docker
+  docker-buildx
+  docker-compose
+  npm
+  pnpm
+  python-pipx
+  python-virtualenv
+)

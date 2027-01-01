@@ -1,7 +1,7 @@
 # Maintainer: Wyatt Foster <wyattfosteredu@gmail.com>
 pkgname=wyatt-hypr-desktop
 pkgver=1
-pkgrel=4
+pkgrel=5
 pkgdesc='Wyatt: Hyprland session and shared desktop tools'
 arch=('any')
 url='https://github.com/WyattFoster2023/pkgbuilds'
@@ -12,6 +12,8 @@ sha256sums=('a060f725fe3b883ba9c4b2b81bc78c132f44bc1ad81350d3016b54e4c0e1917f'
             'c3d4dbd094b2787c3e9d861fe1849576def59a6f3171fff088b40bff56e62b18')
 depends=(
   wyatt-base
+  wyatt-dev
+  wyatt-desktop-hw
   hyprland
   hypridle
   hyprlock

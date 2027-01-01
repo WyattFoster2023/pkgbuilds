@@ -1,13 +1,14 @@
 # Maintainer: Wyatt Foster <wyattfosteredu@gmail.com>
 pkgname=wyatt-base
 pkgver=1
-pkgrel=3
-pkgdesc='Wyatt: base CLI, networking, fonts and dev tools'
+pkgrel=4
+pkgdesc='Wyatt: base CLI and networking (headless-safe, any machine)'
 arch=('any')
 url='https://github.com/WyattFoster2023/pkgbuilds'
 license=('MIT')
 depends=(
   base-devel
+  linux-firmware
   sudo
   git
   github-cli
@@ -33,21 +34,5 @@ depends=(
   openbsd-netcat
   networkmanager
   tailscale
-  gnome-keyring
-  bluez-utils
-  power-profiles-daemon
-  brightnessctl
-  docker
-  docker-buildx
-  docker-compose
-  npm
-  pnpm
-  python-pipx
-  python-virtualenv
-  inter-font
-  ttf-jetbrains-mono-nerd
-  ttf-nerd-fonts-symbols
-  ttf-roboto
-  ttf-roboto-mono
   paru-bin
 )

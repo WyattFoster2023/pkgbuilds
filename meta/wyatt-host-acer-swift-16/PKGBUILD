@@ -1,23 +1,20 @@
 # Maintainer: Wyatt Foster <wyattfosteredu@gmail.com>
 pkgname=wyatt-host-acer-swift-16
 pkgver=1
-pkgrel=2
+pkgrel=3
 pkgdesc='Wyatt: Acer Swift 16 (Panther Lake) hardware'
 arch=('any')
 url='https://github.com/WyattFoster2023/pkgbuilds'
 license=('MIT')
 depends=(
   wyatt-hypr-desktop
-  linux-firmware
+  wyatt-x86
+  wyatt-intel-gpu
   sof-firmware
-  mesa
-  vulkan-intel
   lib32-mesa
   lib32-vulkan-intel
-  intel-media-driver
   thermald
   bolt
-  linux-headers
   acer-wmi-battery-dkms
 )
 conflicts=(

@@ -1,0 +1,12 @@
+# Maintainer: Wyatt Foster <wyattfosteredu@gmail.com>
+pkgname=wyatt-x86
+pkgver=1
+pkgrel=1
+pkgdesc='Wyatt: x86_64 stock kernel and headers'
+arch=('any')
+url='https://github.com/WyattFoster2023/pkgbuilds'
+license=('MIT')
+depends=(
+  linux
+  linux-headers
+)

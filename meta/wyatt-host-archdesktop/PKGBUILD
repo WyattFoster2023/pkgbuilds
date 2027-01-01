@@ -8,10 +8,8 @@ url='https://github.com/WyattFoster2023/pkgbuilds'
 license=('MIT')
 depends=(
   wyatt-server
-  linux-firmware
-  linux-headers
+  wyatt-x86
+  wyatt-nvidia
   amd-ucode
   nvidia-open
-  nvidia-utils
-  nvidia-container-toolkit
 )

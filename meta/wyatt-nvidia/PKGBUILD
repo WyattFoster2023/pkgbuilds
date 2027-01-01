@@ -1,0 +1,12 @@
+# Maintainer: Wyatt Foster <wyattfosteredu@gmail.com>
+pkgname=wyatt-nvidia
+pkgver=1
+pkgrel=1
+pkgdesc='Wyatt: NVIDIA userspace and container toolkit (driver module chosen per host)'
+arch=('any')
+url='https://github.com/WyattFoster2023/pkgbuilds'
+license=('MIT')
+depends=(
+  nvidia-utils
+  nvidia-container-toolkit
+)

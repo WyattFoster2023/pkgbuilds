@@ -1,0 +1,13 @@
+# Maintainer: Wyatt Foster <wyattfosteredu@gmail.com>
+pkgname=wyatt-intel-gpu
+pkgver=1
+pkgrel=1
+pkgdesc='Wyatt: Intel graphics stack (Mesa, Vulkan, media)'
+arch=('any')
+url='https://github.com/WyattFoster2023/pkgbuilds'
+license=('MIT')
+depends=(
+  mesa
+  vulkan-intel
+  intel-media-driver
+)

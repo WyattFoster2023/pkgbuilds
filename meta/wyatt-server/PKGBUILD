@@ -13,8 +13,6 @@ depends=(
   # Longhorn: iscsiadm on the node, NFS server for the backup target at /srv/nfs/longhorn
   open-iscsi
   nfs-utils
-  # LAN file shares (filestore, media, downloads)
-  samba
   # memory: compressed swap, see /etc/systemd/zram-generator.conf
   zram-generator
   # ops

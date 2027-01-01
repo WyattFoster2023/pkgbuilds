@@ -14,5 +14,4 @@ depends=(
   nvidia-open
   nvidia-utils
   nvidia-container-toolkit
-  coolercontrol
 )
